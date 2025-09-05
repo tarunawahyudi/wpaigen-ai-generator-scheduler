@@ -1,0 +1,22 @@
+{
+  "name": "wpaigen-ai-generator-scheduler",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun index.ts",
+    "test": "bun test",
+    "test:reset": "bun test-reset.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/pg": "^8.15.5"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "node-cron": "^4.2.1",
+    "pg": "^8.16.3"
+  }
+}
